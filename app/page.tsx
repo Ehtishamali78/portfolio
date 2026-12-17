@@ -116,16 +116,6 @@ const experience = [
     ],
   },
   {
-    role: "Data Analyst",
-    company: "Omnisuit · Remote",
-    period: "Mar 2022 – Sep 2024",
-    details: [
-      "Worked on ETL workflows and data processing using Python, Pandas, SQL and Spark.",
-      "Created data visualisations and reporting solutions using tools including Power BI, Tableau and dashboard frameworks.",
-      "Contributed to cloud data workflows that reduced data access latency from hours to minutes.",
-    ],
-  },
-  {
     role: "Junior JavaScript Developer",
     company: "IDprop · Property Management Software, UK",
     period: "Jun 2021 – Oct 2021",
