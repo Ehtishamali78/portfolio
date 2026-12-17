@@ -159,7 +159,7 @@ const education = [
     degree: "BSc Computer Science",
     institution: "Federal Urdu University of Arts, Sciences & Technology",
     period: "2015 – 2019",
-    result: "2.96 / 4.00",
+    // result: "2.96 / 4.00",
     note: "Final-year project: E-Commerce Theme Development Using WordPress.",
   },
 ];
