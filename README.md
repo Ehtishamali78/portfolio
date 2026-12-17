@@ -1,43 +1,174 @@
-# Ehtisham Ali — Portfolio
+# Ehtisham Ali — Personal Portfolio
 
-A dark, responsive personal portfolio built with Next.js App Router, TypeScript and Tailwind CSS.
+Welcome to my personal portfolio! I'm a Full-Stack Developer with an MSc in Computer Science and Technology (Distinction), interested in building scalable web applications and exploring Artificial Intelligence, Data Science and Cloud Technologies.
 
-## Run locally
+This portfolio showcases my professional experience, technical skills, academic projects and selected freelance work.
 
-Requirements: Node.js 20.9 or newer.
+🌐 **Live Portfolio:** [https://ehtishamali78.github.io/portfolio/](https://ehtishamali78.github.io/portfolio/)
+
+## About Me
+
+I have over 5 years of experience in software development, working across frontend and backend technologies. My experience includes developing web applications, building REST APIs, integrating third-party services, working with databases and exploring AI-driven solutions.
+
+My academic background includes an MSc in Computer Science and Technology from Ulster University, where I graduated with Distinction.
+
+## Tech Stack
+
+**Frontend**
+- React.js
+- Next.js
+- Vue.js
+- JavaScript
+- HTML5 & CSS3
+- Tailwind CSS
+- Bootstrap
+
+**Backend**
+- PHP
+- Laravel
+- Node.js
+- Express.js
+- REST APIs
+
+**Databases**
+- MySQL
+- PostgreSQL
+- MongoDB
+- Redis
+
+**AI & Data Science**
+- Python
+- PyTorch
+- Hugging Face
+- Pandas & NumPy
+- Scikit-learn
+- Apache Spark
+- Generative AI
+- Machine Learning
+
+**Cloud & DevOps**
+- AWS
+- Microsoft Azure
+- Docker
+- Git & GitHub
+- GitHub Actions
+- CI/CD
+
+## Featured Projects
+
+### EdgeSynth — Generative AI for Synthetic Edge Data
+An MSc dissertation project exploring the generation of synthetic IoT sensor data using GPT-2 and transformer-based models, with a focus on privacy and edge computing.
+
+**Technologies:** Python, PyTorch, Hugging Face, Pandas, NumPy, Streamlit.
+
+[View on GitHub](https://github.com/Ehtishamali78/EdgeSynth)
+
+### Wandermigo — Travel & Social Networking Platform
+A freelance project designed to help solo travellers discover travel companions, plan journeys, share experiences and connect with people following similar routes.
+
+**Technologies:** PHP, Laravel, Vue.js, JavaScript, MySQL, Tailwind CSS.
+
+### Video Sharing Web Application
+A video-sharing application developed as part of my academic work, using a modern web technology stack and cloud services.
+
+**Technologies:** React, Node.js, Express.js, MongoDB, Docker, Azure, AWS.
+
+### Grid World Q-Learning Agent
+A reinforcement learning project exploring how an agent learns to navigate an environment using Q-Learning and Markov Decision Processes.
+
+**Technologies:** Python, NumPy, Matplotlib, Reinforcement Learning.
+
+### Stop-and-Search Crime Analysis
+A big data project analysing London stop-and-search data using distributed data processing technologies.
+
+**Technologies:** Apache Spark, HDFS, SQL, Python, Zeppelin.
+
+### Tesla Data Analysis
+A data analysis project exploring Tesla-related data and presenting insights through analytical techniques.
+
+[View on GitHub](https://github.com/Ehtishamali78/tesla-analysis)
+
+## Awards & Achievements
+
+- **Professor Michaela Keenan Award** — Ulster University, 2026.
+- **Dean's List Award** — Ulster University, 2025.
+- MSc Computer Science and Technology — Distinction, Ulster University.
+
+## Getting Started
+
+To run this portfolio locally, follow these steps:
+
+### Prerequisites
+
+- Node.js 20.9 or later
+- npm
+- Git
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Ehtishamali78/portfolio.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd portfolio
+```
+
+Install dependencies:
 
 ```bash
 npm install
+```
+
+Start the development server:
+
+```bash
 npm run dev
 ```
 
-Open http://localhost:3000.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-## Publish with GitHub Pages
+### Production Build
 
-1. Create a **public** GitHub repository named `portfolio` under your GitHub account.
-2. Upload the contents of this project folder to the repository root (the `app`, `public`, `.github`, and config files should be at the top level).
-3. Commit the files to the `main` branch.
-4. In the GitHub repository, open **Settings → Pages**.
-5. Under **Build and deployment → Source**, select **GitHub Actions**.
-6. Open the **Actions** tab and wait for **Deploy portfolio to GitHub Pages** to finish successfully.
-7. Your site should be available at https://ehtishamali78.github.io/portfolio/.
+To generate the static production version:
 
-The included GitHub Actions workflow builds the Next.js app as a static site and deploys it automatically whenever you push changes to `main`.
+```bash
+npm run build
+```
 
-## Before publishing
+The generated website files will be available in the `out` directory.
 
-- Review the included `public/cv.pdf` and confirm you want your CV publicly downloadable.
-- Add your confirmed certification names, providers and dates. The supplied CV mentions a 94% technical certification assessment but does not name the certification.
-- Confirm the wording and dates in the experience section.
-- Add approved project screenshots and live URLs for projects that are currently private or unavailable.
-- Review all content and links before deployment.
+## Deployment
 
-## Notes
+This portfolio is deployed using **GitHub Pages** and GitHub Actions.
 
-- This repository is configured for the GitHub Pages project URL `/portfolio/`.
-- If you choose a different repository name, the workflow automatically uses that repository name for the Pages base path.
-- This is a static export. Features requiring a Next.js server (such as server actions or API routes) are not supported by GitHub Pages.
-- Wandermigo is presented as a freelance/client project, not as a completed public product.
-- Project links are only included where a known GitHub repository was available.
-- Certifications are not listed until the exact credentials are confirmed.
+The deployment workflow is located at:
+
+`.github/workflows/deploy.yml`
+
+Whenever changes are pushed to the `main` branch, GitHub Actions automatically builds and deploys the updated website.
+
+**Live website:**  
+https://ehtishamali78.github.io/portfolio/
+
+To enable deployment for your own repository:
+
+1. Open your GitHub repository.
+2. Navigate to **Settings → Pages**.
+3. Set the deployment source to **GitHub Actions**.
+4. Push changes to the `main` branch.
+5. Check the **Actions** tab to monitor deployment.
+
+## Connect With Me
+
+- **LinkedIn:** [linkedin.com/in/ehtisham-ali-0112b2137](https://www.linkedin.com/in/ehtisham-ali-0112b2137/)
+- **GitHub:** [github.com/Ehtishamali78](https://github.com/Ehtishamali78)
+- **Email:** [ehtishamali.developer@gmail.com](mailto:ehtishamali.developer@gmail.com)
+
+---
+
+⭐ Thank you for visiting my portfolio and exploring my work!
