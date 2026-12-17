@@ -359,7 +359,7 @@ export default function Home() {
             <p className="eyebrow">RECOGNITION</p>
             <h3>Academic achievements</h3>
             <ul>{awards.map((award) => <li key={award}>{award}</li>)}</ul>
-            <p className="small-note">Certification details will be added after the verified certificate list is supplied.</p>
+            <p className="small-note"></p>
           </aside>
         </div>
       </section>
