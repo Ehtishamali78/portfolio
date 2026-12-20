@@ -239,7 +239,7 @@ export default function Home() {
             practical, scalable solutions.
           </p>
           <div className="hero-actions">
-            <a className="button button-primary" href="#projects">Explore my work <ArrowUpRight size={17} /></a>\n            <a className="button button-secondary" href="/cv.pdf" target="_blank" rel="noreferrer">View CV <ArrowUpRight size={16} /></a>
+            <a className="button button-primary" href="#projects">Explore my work <ArrowUpRight size={17} /></a>            <a className="button button-secondary" href="/cv.pdf" target="_blank" rel="noreferrer">View CV <ArrowUpRight size={16} /></a>
             <a className="button button-secondary" href="#contact">Get in touch <ArrowRight size={16} /></a>
           </div>
           <div className="social-links">
