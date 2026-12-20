@@ -85,7 +85,11 @@ h1 span{background:linear-gradient(100deg,#a99cff,#68d8e6);background-clip:text;
 .project-link{margin-top:auto;padding-top:20px;display:flex;align-items:center;gap:7px;color:#c1b8ff;font-size:12px;font-weight:700}.project-link-muted{color:#7e8999;font-weight:400}
 .education-grid{display:grid;grid-template-columns:1.4fr .8fr;gap:18px}
 .education-list{display:grid;gap:14px}.education-card{display:flex;gap:18px;padding:23px}.education-icon{flex-shrink:0;margin:0}.education-period{font-size:9px;margin-bottom:6px}.education-card h3{margin-bottom:4px}.education-institution{color:#a99cff;font-size:12px;margin-bottom:9px}.education-result{display:inline-block;color:#8be0b6;background:#76e0b012;border:1px solid #76e0b02b;padding:4px 8px;border-radius:4px;font:10px 'DM Mono',monospace}.education-note{font-size:11px;color:var(--muted);margin:10px 0 0}
-.awards-card{padding:25px}.awards-card h3{margin-bottom:15px}.awards-card li{margin-bottom:8px}.small-note{font-size:10px;color:#788394;margin:20px 0 0}
+.awards-card{padding:25px}.awards-card h3{margin-bottom:18px}
+.award-list{display:grid;gap:18px}.award-item{display:grid;grid-template-columns:104px 1fr;gap:14px;align-items:center;padding-top:16px;border-top:1px solid var(--line)}
+.award-item>a{display:block;border-radius:7px;overflow:hidden;background:#fff}.award-item img{display:block;width:100%;height:124px;object-fit:cover;object-position:top}
+.award-item h4{font-size:13px;margin:0 0 5px}.award-item p{font-size:11px;line-height:1.6;color:var(--muted);margin:0 0 7px}.award-item span{font:9px 'DM Mono',monospace;color:#a99cff}
+@media(max-width:680px){.award-item{grid-template-columns:90px 1fr}.award-item img{height:112px}}
 .research-panel{display:grid;grid-template-columns:1.2fr .8fr;gap:70px;align-items:center}.research-panel>div:first-child>p:not(.eyebrow){color:var(--muted);font-size:14px;line-height:1.9}.text-link{display:inline-flex;align-items:center;gap:8px;color:#b9adff;font-size:12px;font-weight:700;margin-top:10px}
 .research-visual{height:270px;border:1px solid var(--line);border-radius:14px;background:radial-gradient(circle at center,rgba(139,124,255,.16),transparent 65%),#111722;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;color:#a99cff}.research-visual span{font:9px 'DM Mono',monospace;letter-spacing:2px;color:#8e9aab}
 .contact-panel{text-align:center;padding:70px 25px;border:1px solid rgba(157,143,255,.2);border-radius:18px;background:radial-gradient(ellipse at 50% 0,rgba(116,99,255,.16),transparent 60%),#111722}

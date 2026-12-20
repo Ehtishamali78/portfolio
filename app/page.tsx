@@ -116,6 +116,16 @@ const experience = [
     ],
   },
   {
+    role: "Data Analyst",
+    company: "Omnisuit · Remote",
+    period: "Mar 2022 – Sep 2024",
+    details: [
+      "Worked on ETL workflows and data processing using Python, Pandas, SQL and Spark.",
+      "Created data visualisations and reporting solutions using tools including Power BI, Tableau and dashboard frameworks.",
+      "Contributed to cloud data workflows that reduced data access latency from hours to minutes.",
+    ],
+  },
+  {
     role: "Junior JavaScript Developer",
     company: "IDprop · Property Management Software, UK",
     period: "Jun 2021 – Oct 2021",
@@ -165,8 +175,20 @@ const education = [
 ];
 
 const awards = [
-  "Dean’s List Award — Outstanding Academic Achievement",
-  "Professor Michaela Keenan Award — Computing programme academic achievement",
+  {
+    name: "Dean’s List Award",
+    detail: "Outstanding Academic Achievement · MSc Computer Science & Technology",
+    year: "Academic year 2024/25",
+    image: "/awards/deans-list-award.webp",
+    alt: "Ulster University Dean’s List Award certificate for outstanding academic achievement, academic year 2024/25.",
+  },
+  {
+    name: "Michaela Keenan Award",
+    detail: "School of Computing · Ulster University",
+    year: "2026",
+    image: "/awards/michaela-keenan-award.webp",
+    alt: "School of Computing certificate recognising Ehtisham Ali as recipient of the Michaela Keenan Award.",
+  },
 ];
 
 function SectionHeading({
@@ -350,17 +372,35 @@ export default function Home() {
             {education.map((item) => (
               <article className="education-card" key={item.degree}>
                 <div className="education-icon"><GraduationCap size={22} /></div>
-                <div><p className="education-period">{item.period}</p><h3>{item.degree}</h3><p className="education-institution">{item.institution}</p><span className="education-result">{item.result}</span><p className="education-note">{item.note}</p></div>
+                <div>
+                  <p className="education-period">{item.period}</p>
+                  <h3>{item.degree}</h3>
+                  <p className="education-institution">{item.institution}</p>
+                  {item.result && <span className="education-result">{item.result}</span>}
+                  <p className="education-note">{item.note}</p>
+                </div>
               </article>
             ))}
           </div>
-          <aside className="awards-card">
+          <div className="awards-card">
             <div className="skill-icon"><Sparkles size={21} /></div>
             <p className="eyebrow">RECOGNITION</p>
-            <h3>Academic achievements</h3>
-            <ul>{awards.map((award) => <li key={award}>{award}</li>)}</ul>
-            <p className="small-note"></p>
-          </aside>
+            <h3>Academic awards</h3>
+            <div className="award-list">
+              {awards.map((award) => (
+                <article className="award-item" key={award.name}>
+                  <a href={award.image} target="_blank" rel="noreferrer" aria-label={`View ${award.name} certificate`}>
+                    <img src={award.image} alt={award.alt} loading="lazy" />
+                  </a>
+                  <div>
+                    <h4>{award.name}</h4>
+                    <p>{award.detail}</p>
+                    <span>{award.year}</span>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </div>
         </div>
       </section>
 
