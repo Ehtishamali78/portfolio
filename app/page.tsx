@@ -82,7 +82,7 @@ const projects = [
     stack: ["Python", "Pandas", "Sentiment Analysis", "Forecasting"],
     link: "https://github.com/Ehtishamali78/tesla-analysis",
     label: "Data project",
-    image: "/images/projects/tesla-analysis.jfif",
+    image: "",
   },
   {
     number: "07",
@@ -93,7 +93,7 @@ const projects = [
     stack: ["Python", "NumPy", "Matplotlib", "Seaborn", "Q-Learning", "MDP"],
     link: "",
     label: "Academic project",
-    image: "/images/projects/grid-world-q-learning.jfif",
+    image: "",
     fit: "contain",
   },
   {
@@ -105,7 +105,7 @@ const projects = [
     stack: ["Apache Spark", "HDFS", "SQL", "Apache Zeppelin", "Python"],
     link: "",
     label: "Academic project",
-    image: "/images/projects/london-crime-analysis.jpeg",
+    image: "",
     fit: "contain",
   },
 ];
