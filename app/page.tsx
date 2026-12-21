@@ -200,14 +200,14 @@ const awards = [
     name: "Dean’s List Award",
     detail: "Outstanding Academic Achievement · MSc Computer Science & Technology",
     year: "Academic year 2024/25",
-    image: "portfolio/awards/deanslistaward.webp",
+    image: "/portfolio/awards/deanslistaward.webp",
     alt: "Ulster University Dean’s List Award certificate for outstanding academic achievement, academic year 2024/25.",
   },
   {
     name: "Michaela Keenan Award",
     detail: "School of Computing · Ulster University",
     year: "2026",
-    image: "portfolio/awards/michaelakeenanaward.webp",
+    image: "/portfolio/awards/michaelakeenanaward.webp",
     alt: "School of Computing certificate recognising Ehtisham Ali as recipient of the Michaela Keenan Award.",
   },
 ];
