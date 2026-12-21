@@ -27,6 +27,7 @@ const projects = [
     stack: ["Python", "PyTorch", "GPT-2", "Hugging Face", "Streamlit"],
     link: "https://github.com/Ehtishamali78/EdgeSynth",
     label: "Research project",
+    image: "",
   },
   {
     number: "02",
@@ -37,6 +38,7 @@ const projects = [
     stack: ["PHP", "Laravel", "Vue.js", "JavaScript", "MySQL", "Tailwind CSS"],
     link: "",
     label: "Client project",
+    image: "",
   },
   {
     number: "03",
@@ -47,6 +49,7 @@ const projects = [
     stack: ["PHP", "Laravel", "Vue.js", "JavaScript", "MySQL", "Tailwind CSS"],
     link: "",
     label: "Client website",
+    image: "", // Falls back to the animated orbit graphic
   },
   {
     number: "04",
@@ -57,6 +60,7 @@ const projects = [
     stack: ["PHP", "Laravel", "Vue.js", "JavaScript", "MySQL", "Tailwind CSS"],
     link: "",
     label: "Client website",
+    image: "", // Falls back to the animated orbit graphic
   },
   {
     number: "05",
@@ -67,18 +71,45 @@ const projects = [
     stack: ["React", "Node.js", "Express", "MongoDB", "Azure Blob Storage", "Docker"],
     link: "",
     label: "Full-stack project",
+    image: "",
   },
   {
-    number: "04",
+    number: "06",
     name: "Tesla Data Analysis",
     type: "Data analysis · Python",
     description:
-      "Analysed Tesla-related data using Python, turning raw information into structured analysis and visual insights.",
-    stack: ["Python", "Pandas", "Data Analysis"],
+      "Analysed Tesla’s digital transformation, revenue trends (2015–2024), 2025–2027 forecasts, and X sentiment on Tesla AI using Python.",
+    stack: ["Python", "Pandas", "Sentiment Analysis", "Forecasting"],
     link: "https://github.com/Ehtishamali78/tesla-analysis",
     label: "Data project",
+    image: "/images/projects/tesla-analysis.jfif",
+  },
+  {
+    number: "07",
+    name: "Grid World Q-Learning Agent",
+    type: "Reinforcement Learning · MSc Project",
+    description:
+      "Implemented a Q-learning agent to solve grid-based path planning with obstacles and special transitions using ε-greedy exploration and value iteration.",
+    stack: ["Python", "NumPy", "Matplotlib", "Seaborn", "Q-Learning", "MDP"],
+    link: "",
+    label: "Academic project",
+    image: "/images/projects/grid-world-q-learning.jfif",
+    fit: "contain",
+  },
+  {
+    number: "08",
+    name: "London Stop-and-Search Analysis",
+    type: "Big Data & Analytics · MSc Project",
+    description:
+      "Analysed London stop-and-search crime records (2014–2017) using distributed processing and SQL analytics to uncover demographic disparities and arrest-rate trends.",
+    stack: ["Apache Spark", "HDFS", "SQL", "Apache Zeppelin", "Python"],
+    link: "",
+    label: "Academic project",
+    image: "/images/projects/london-crime-analysis.jpeg",
+    fit: "contain",
   },
 ];
+
 
 const skillGroups = [
   {
@@ -113,16 +144,6 @@ const experience = [
       "Modernised a legacy Japanese tax system by moving business logic into Laravel APIs and building a Next.js interface.",
       "Worked with REST APIs, relational databases, Redis, Docker and cloud services.",
       "Improved data retrieval performance by approximately 40% through application and database optimisation.",
-    ],
-  },
-  {
-    role: "Data Analyst",
-    company: "Omnisuit · Remote",
-    period: "Mar 2022 – Sep 2024",
-    details: [
-      "Worked on ETL workflows and data processing using Python, Pandas, SQL and Spark.",
-      "Created data visualisations and reporting solutions using tools including Power BI, Tableau and dashboard frameworks.",
-      "Contributed to cloud data workflows that reduced data access latency from hours to minutes.",
     ],
   },
   {
@@ -210,6 +231,7 @@ function SectionHeading({
 }
 
 export default function Home() {
+  const totalProjects = String(projects.length).padStart(2, "0");
   return (
     <main>
       <header className="site-header">
@@ -349,19 +371,59 @@ export default function Home() {
       <section className="section section-muted" id="projects">
         <div className="page-wrap">
           <SectionHeading eyebrow="04 / SELECTED WORK" title="Projects & research" description="A selection of work spanning full-stack products, data analysis and generative AI research." />
+          
+
           <div className="projects-grid">
             {projects.map((project) => (
               <article className="project-card" key={project.number}>
-                <div className="project-top"><span>{project.number} / 08</span><span className="project-label">{project.label}</span></div>
-                <div className="project-art"><Code2 size={35} /><span className="art-orbit" /><span className="art-orbit art-orbit-two" /></div>
+                <div className="project-top">
+                  <span>{project.number} / {totalProjects}</span>
+                  <span className="project-label">{project.label}</span>
+                </div>
+
+                <div className={`project-art ${project.image ? "has-image" : ""}`}>
+                  {project.image ? (
+                    <img
+                      src={project.image}
+                      alt={`${project.name} project thumbnail`}
+                      className="project-thumbnail"
+                      loading="lazy"
+                    />
+                  ) : (
+                    <>
+                      <Code2 size={35} />
+                      <span className="art-orbit" />
+                      <span className="art-orbit art-orbit-two" />
+                    </>
+                  )}
+                </div>
+
                 <p className="project-type">{project.type}</p>
                 <h3>{project.name}</h3>
                 <p className="project-description">{project.description}</p>
-                <div className="project-stack">{project.stack.map((tech) => <span key={tech}>{tech}</span>)}</div>
-                {project.link ? <a className="project-link" href={project.link} target="_blank" rel="noreferrer">View project <ArrowUpRight size={16} /></a> : <span className="project-link project-link-muted">Project details available on request</span>}
+                <div className="project-stack">
+                  {project.stack.map((tech) => (
+                    <span key={tech}>{tech}</span>
+                  ))}
+                </div>
+                {project.link ? (
+                  <a
+                    className="project-link"
+                    href={project.link}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    View project <ArrowUpRight size={16} />
+                  </a>
+                ) : (
+                  <span className="project-link project-link-muted">
+                    Project details available on request
+                  </span>
+                )}
               </article>
             ))}
           </div>
+
         </div>
       </section>
 

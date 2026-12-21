@@ -78,7 +78,7 @@ h1 span{background:linear-gradient(100deg,#a99cff,#68d8e6);background-clip:text;
 .project-card:hover{transform:translateY(-4px);border-color:rgba(155,140,255,.35)}
 .project-top{display:flex;justify-content:space-between;align-items:center;color:#778395;font:10px 'DM Mono',monospace}
 .project-label{color:#b2a8ff;background:rgba(139,124,255,.1);padding:5px 8px;border-radius:4px}
-.project-art{height:112px;position:relative;display:grid;place-items:center;margin:16px 0 14px;overflow:hidden;border-radius:8px;background:radial-gradient(circle at 50% 50%,rgba(130,113,255,.19),transparent 60%),linear-gradient(120deg,#171c2a,#111b24);color:#a99cff}
+.project-art{height: 280px;position:relative;display:grid;place-items:center;margin:16px 0 14px;overflow:hidden;border-radius:8px;background:radial-gradient(circle at 50% 50%,rgba(130,113,255,.19),transparent 60%),linear-gradient(120deg,#171c2a,#111b24);color:#a99cff}
 .art-orbit{position:absolute;width:145px;height:55px;border:1px solid rgba(147,132,255,.35);border-radius:50%;transform:rotate(-25deg)}
 .art-orbit-two{transform:rotate(35deg);border-color:rgba(105,213,232,.25)}
 .project-type{font-size:9px;color:#83cbd7;margin-bottom:7px}.project-card h3{font-size:23px;margin-bottom:9px}.project-description{color:var(--muted);font-size:12px;line-height:1.8;min-height:65px}.project-stack{margin-top:13px}.project-stack span{font-size:9px;padding:5px 7px}
