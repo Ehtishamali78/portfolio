@@ -91,7 +91,7 @@ const projects = [
     description:
       "Implemented a Q-learning agent to solve grid-based path planning with obstacles and special transitions using ε-greedy exploration and value iteration.",
     stack: ["Python", "NumPy", "Matplotlib", "Seaborn", "Q-Learning", "MDP"],
-    link: "",
+    link: "https://github.com/Ehtishamali78/gridworld-qlearning",
     label: "Academic project",
     image: "",
     fit: "contain",
