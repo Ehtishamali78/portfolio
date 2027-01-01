@@ -27,7 +27,7 @@ const projects = [
     stack: ["Python", "PyTorch", "GPT-2", "Hugging Face", "Streamlit"],
     link: "https://github.com/Ehtishamali78/EdgeSynth",
     label: "Research project",
-    image: "",
+    image: "/portfolio/images/projects/EdgeSynth.jpeg",
   },
   {
     number: "02",
@@ -38,7 +38,7 @@ const projects = [
     stack: ["PHP", "Laravel", "Vue.js", "JavaScript", "MySQL", "Tailwind CSS"],
     link: "",
     label: "Client project",
-    image: "",
+    image: "/portfolio/images/projects/Wandermigo.png",
   },
   {
     number: "03",
@@ -71,7 +71,7 @@ const projects = [
     stack: ["React", "Node.js", "Express", "MongoDB", "Azure Blob Storage", "Docker"],
     link: "",
     label: "Full-stack project",
-    image: "",
+    image: "/portfolio/images/projects/VideoSharingApp.jpeg",
   },
   {
     number: "06",
@@ -82,7 +82,7 @@ const projects = [
     stack: ["Python", "Pandas", "Sentiment Analysis", "Forecasting"],
     link: "https://github.com/Ehtishamali78/tesla-analysis",
     label: "Data project",
-    image: "",
+    image: "/portfolio/images/projects/TeslaAnalysis.jfif",
   },
   {
     number: "07",
@@ -93,7 +93,7 @@ const projects = [
     stack: ["Python", "NumPy", "Matplotlib", "Seaborn", "Q-Learning", "MDP"],
     link: "https://github.com/Ehtishamali78/gridworld-qlearning",
     label: "Academic project",
-    image: "",
+    image: "/portfolio/images/projects/GridWorld.jpeg",
     fit: "contain",
   },
   {
@@ -105,9 +105,32 @@ const projects = [
     stack: ["Apache Spark", "HDFS", "SQL", "Apache Zeppelin", "Python"],
     link: "",
     label: "Academic project",
-    image: "",
+    image: "/portfolio/images/projects/LondonCrimeAnalysis.jpeg",
     fit: "contain",
   },
+  {
+    number: "09",
+    name: "Mental Health Treatment Prediction",
+    type: "Data Science & Machine Learning · MSc Group Project",
+    description:
+      "Collaborated in a team of three to develop machine learning models for predicting employees' mental health treatment needs using workplace survey data. Compared Random Forest, Logistic Regression and XGBoost, applying SHAP-based explainability, feature importance analysis and gender bias assessment to explore responsible AI in healthcare-related applications.",
+    stack: [
+      "R",
+      "Tidyverse",
+      "Caret",
+      "Random Forest",
+      "Logistic Regression",
+      "XGBoost",
+      "SHAP",
+      "Explainable AI",
+      "Data Visualisation",
+    ],
+    link: "",
+    label: "MSc group project",
+    image: "/portfolio/images/projects/MentalHealth.jpeg",
+    fit: "contain",
+  },
+
 ];
 
 
